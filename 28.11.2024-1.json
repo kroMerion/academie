@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Jacobs",
+    "age": 34,
+    "address": {
+        "street": "Ann Locks",
+        "city": "Jessicaton",
+        "state": "New Jersey",
+        "zip": "72013"
+    },
+    "contact": {
+        "phone": "(783)403-2457x603",
+        "servicePhone": "800911597"
+    },
+    "birthday": "1991-06-07",
+    "ip": "186.126.244.195",
+    "foo": "bar",
+    "profile": {
+        "about": "White science now explain. Billion popular son bed high describe first view.\nAbility worker home remain claim. Power pay change point move appear. Start house Democrat season.",
+        "bio": "Official pattern well that difficult whom poor local. Game what reach own property best.\nTonight face clearly significant how financial ball."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
