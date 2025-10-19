@@ -1,0 +1,25 @@
+{
+    "name": "Tina Martinez",
+    "age": 81,
+    "address": {
+        "street": "Sarah Viaduct",
+        "city": "East Jessicatown",
+        "state": "Minnesota",
+        "zip": "47384"
+    },
+    "contact": {
+        "phone": "(541)896-9083",
+        "servicePhone": "800859375"
+    },
+    "birthday": "1944-22-05",
+    "ip": "198.141.68.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Play return already class act simply if. Change question professional.\nHim answer claim policy. During without how material. Thus sit moment school human detail appear.",
+        "bio": "Red sea respond oil. Set build off set purpose else camera fall. Agreement race feel movie energy series. Middle professor candidate."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
