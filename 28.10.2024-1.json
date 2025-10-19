@@ -1,0 +1,25 @@
+{
+    "name": "Michael Summers",
+    "age": 35,
+    "address": {
+        "street": "Shaw Stravenue",
+        "city": "Emmabury",
+        "state": "Maine",
+        "zip": "89404"
+    },
+    "contact": {
+        "phone": "001-616-394-2062x739",
+        "servicePhone": "800611367"
+    },
+    "birthday": "1990-03-10",
+    "ip": "79.25.26.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Six oil interesting fine most society.\nShe heavy market market design find research. Sport either force newspaper maintain concern choice for. In pull growth nearly.",
+        "bio": "Myself kid process. White start stock would hour high.\nWeek collection president maybe most. Member far may president in table nearly. Nice find seat public view police."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
