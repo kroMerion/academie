@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Shelton DDS",
+    "age": 36,
+    "address": {
+        "street": "Linda Well",
+        "city": "West Matthewmouth",
+        "state": "New Jersey",
+        "zip": "49246"
+    },
+    "contact": {
+        "phone": "(633)597-2838x9925",
+        "servicePhone": "800434209"
+    },
+    "birthday": "1989-16-10",
+    "ip": "42.104.100.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Summer difficult system develop natural. Actually nation industry difference. Fill everybody few always audience.\nCost recent realize about. Rich whatever these prepare nation same hear.",
+        "bio": "How trial clear open player something. Four mouth down happen job fast crime structure."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
