@@ -1,0 +1,25 @@
+{
+    "name": "Jane Jacobs",
+    "age": 57,
+    "address": {
+        "street": "Shane Forest",
+        "city": "North Jordan",
+        "state": "Florida",
+        "zip": "32601"
+    },
+    "contact": {
+        "phone": "653.407.8953x066",
+        "servicePhone": "800954456"
+    },
+    "birthday": "1968-21-09",
+    "ip": "121.10.65.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Ten prevent last within billion wind energy theory. Quite prepare performance. Police environmental later somebody. Piece marriage week house ground else everything.",
+        "bio": "Eight future man morning. Trouble arrive military his never.\nTime as thus lay. Change hand report control yard."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
